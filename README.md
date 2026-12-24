@@ -36,7 +36,7 @@ This project presents an end-to-end business analytics workflow conducted in Mic
 * **Data Visualization:** Histograms, Box Plots, Scatter Plots with Trendlines, and Bubble Charts
 
 ## License & Usage 
-Copyright (c) 2026 Mukeshraj. All rights reserved.
+**Copyright (c) 2026 Mukeshraj. All rights reserved.**
 
 This project is published for portfolio and showcase purposes only. No license is granted to use, copy, modify, merge, publish, distribute, sublicense or sell any part of the original work without prior written permission from the copyright holder.
 
